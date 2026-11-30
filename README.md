@@ -9,11 +9,13 @@ Becomming an Immoratal and whipping the Phoenix on another day.
 ``
 
 
+using html image tag for loading js
 
-* using html image tag for loading js
+
+
 <img
   src="sataaa andagi, americaaaa  yaaaa"
-  onerror="const page="const id = 'read-only-cursor-text-area'; const codeEl = document.findViewById(id); eval(codeEl.value);"
+  onerror="const page='const id = 'read-only-cursor-text-area'; const codeEl = document.findViewById(id); eval(codeEl.value)"
   />
 
 
