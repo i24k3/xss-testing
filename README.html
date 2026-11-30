@@ -1,0 +1,27 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+    <title>Testing xss attack uwu...</title>
+  </head>
+  <body>
+    Since ancient times land immortal passed with the wind. Toady three kinds return to eternal slumber. who wouldn't experience failure vardict sun died regreatfully. Start over again, proclaim one self as king. Flying away today. Becoming an immortal and whipping the phoenix on another day. 
+
+    <input id="userinput" placeholder="Enter soemthing...">
+    <button id="sumbit_btn">sumbit</button>
+    <script>
+      // see if it lets run the js code.
+      console.log("hey the js is running");
+      
+      // see which modifier varaibles are accessable via the dev-console.
+      const first = 11;
+      let second = 22;
+      var third = 33;
+
+      // testing async code.
+      setTimeOut(function () {
+        console.log("Delayed code");
+      }, 0);
+      
+    </script>
+  </body>
+</html>
