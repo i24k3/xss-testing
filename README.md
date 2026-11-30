@@ -10,8 +10,8 @@ Becomming an Immoratal and whipping the Phoenix on another day.
 
 * using markdown and image to see if it can load js.
 
-![halooo eburiniya- i am a bird]("...")
-
+![halooo eburiniya- i am a bird]("/script.js")
+![halooo eburiniya- i am a bird]("https://raw.githubusercontent.com/i24k3/xss-testing/refs/heads/main/script.js")
 * using html image tag for loading js
 
 <img
