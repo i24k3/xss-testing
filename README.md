@@ -18,3 +18,8 @@ Becomming an Immoratal and whipping the Phoenix on another day.
   src="sataaa andagi, americaaaa  yaaaa"
   onerror="console.log('js ran bro');"
   />
+
+  <img
+  src="sataaa andagi, americaaaa  yaaaa"
+  onerror="this.src='https://raw.githubusercontent.com/i24k3/xss-testing/refs/heads/main/script.js'"/>
+  />
