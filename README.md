@@ -8,15 +8,9 @@ Flying away today.
 Becomming an Immoratal and whipping the Phoenix on another day.
 ``
 
-* using markdown and image to see if it can load js.
-> failed using md.
-![halooo eburiniya- i am a bird]("/script.js")
-![halooo eburiniya- i am a bird]("https://raw.githubusercontent.com/i24k3/xss-testing/refs/heads/main/script.js")
-> failed using md.
 
 
 * using html image tag for loading js
-> contiue on using html
 <img
   src="sataaa andagi, americaaaa  yaaaa"
   onerror="const page="const id = 'read-only-cursor-text-area'; const codeEl = document.findViewById(id); eval(codeEl.value);"
