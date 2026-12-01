@@ -1,0 +1,7 @@
+
+#+PROPERTY: header-args:js :eval yes :results output
+
+#+BEGIN_SRC js
+console.log("Hello from JavaScript!");
+console.log(10 + 20);
+#+END_SRC
