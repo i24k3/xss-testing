@@ -1,21 +1,29 @@
-<!DOCTYPE HTML>
-<html>
-  <head>
-    <title>test html page...</title>
-  </head>
-  <body>
-    <h1>well here it goes...</h1>
-    <h2 id="name">....</h2>
-    <h3 id="msg>...</h3>
-    <script>
-      console.log("JavaScript is alive!")
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JSON Experiment</title>
+</head>
+<body>
 
-fetch("./data.json")
-    .then(response => response.json())
-    .then(data => {
-        console.log("JSON received:", data);
-    })
-    .catch(console.error);
+    <h1>My experiment</h1>
+
+    <script>
+        console.log("JavaScript is alive!");
+
+        fetch("./data.json")
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(`HTTP error: ${response.status}`);
+                }
+
+                return response.json();
+            })
+            .then(data => {
+                console.log("JSON received:", data);
+            })
+            .catch(error => console.error("Fetch failed:", error));
     </script>
-  </body>
+
+</body>
 </html>
