@@ -8,21 +8,14 @@
     <h2 id="name">....</h2>
     <h3 id="msg>...</h3>
     <script>
-      fetch("./data.json")
-    .then(response => {
-        if (!response.ok) {
-            throw new Error(`HTTP error: ${response.status}`);
-        }
+      console.log("JavaScript is alive!")
 
-        return response.json();
-    })
+fetch("./data.json")
+    .then(response => response.json())
     .then(data => {
-        console.log(data);
-
-        document.getElementById("name").textContent = data.name;
-        document.getElementById("msg").textContent = data.msg;
+        console.log("JSON received:", data);
     })
-    .catch(error => console.error("Fetch failed:", error));
+    .catch(console.error);
     </script>
   </body>
 </html>
