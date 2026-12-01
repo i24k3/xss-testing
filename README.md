@@ -7,8 +7,9 @@ using iframe in markdown to see if renders
 </iframe>
 
 using markdown verseio
-syntax: 
-```
-[🌐 View Live Website](https://yourusername.github.io/your-repo/)
-```
-[view page](https://i24k3.github.io/xss-testing/test.html)
+<a href="https://your-website.com" target="_blank">
+  <img src="https://i24k3.github.io/xss-testing/test.html"
+      onerror="console.log('err');"
+       alt="Website Preview" 
+       width="100%">
+</a>
