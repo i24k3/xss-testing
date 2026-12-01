@@ -1,30 +1,14 @@
 
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>HTML Event Laboratory</title>
-</head>
+<html>
 <body>
+    <h1>Parent document</h1>
 
-    <h1>Event Testing</h1>
-
-    <img
-        src="/does-not-exist.png"
-        onerror="console.log('Image failed to load!')"
-        onload="console.log('Image loaded!')"
-    />
-
-    <button onclick="console.log('Button clicked!')">
-        Hello
-    </button>
-
-    <div
-        onmouseenter="console.log('Mouse entered region!')"
-        style="width:200px;height:100px;background:lightblue;"
-    >
-        Hover over me
-    </div>
-
+    <iframe
+        src="https://raw.githubusercontent.com/i24k3/xss-testing/refs/heads/main/test.html"
+        width="500"
+        height="300"
+        title="HTML experiment">
+    </iframe>
 </body>
 </html>
