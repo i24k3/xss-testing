@@ -1,8 +1,30 @@
-<img
-  src="/does-not-exist.png"
-  onerror="console.log('Image failed to load!')"
-  onload="console.log('image loaded maybe?');"
-/>
 
-<button onclick="console.log('button clicked');">hello</button>
-<div onmouseenter="console.log('mouse entered region');">region</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Event Laboratory</title>
+</head>
+<body>
+
+    <h1>Event Testing</h1>
+
+    <img
+        src="/does-not-exist.png"
+        onerror="console.log('Image failed to load!')"
+        onload="console.log('Image loaded!')"
+    />
+
+    <button onclick="console.log('Button clicked!')">
+        Hello
+    </button>
+
+    <div
+        onmouseenter="console.log('Mouse entered region!')"
+        style="width:200px;height:100px;background:lightblue;"
+    >
+        Hover over me
+    </div>
+
+</body>
+</html>
