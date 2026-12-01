@@ -5,5 +5,24 @@
   </head>
   <body>
     <h1>well here it goes...</h1>
+    <h2 id="name">....</h2>
+    <h3 id="msg>...</h3>
+    <script>
+      fetch("./data.json")
+    .then(response => {
+        if (!response.ok) {
+            throw new Error(`HTTP error: ${response.status}`);
+        }
+
+        return response.json();
+    })
+    .then(data => {
+        console.log(data);
+
+        document.getElementById("name").textContent = data.name;
+        document.getElementById("msg").textContent = data.msg;
+    })
+    .catch(error => console.error("Fetch failed:", error));
+    </script>
   </body>
 </html>
